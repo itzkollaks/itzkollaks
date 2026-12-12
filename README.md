@@ -14,7 +14,7 @@
 - ☕ **Java:** `Loom (virtual threads)`, `Class-File API`
 - 🗄️ **Databases:** `SQLite`, `H2`, `MongoDB`
 - 🛠️ **Build & DevOps:** `Maven`, `Gradle`
-- ⛏️ **Minecraft:** `Paper`, `Bukkit`, `Spigot API`
+- ⛏️ **Minecraft:** `Paper`, `Bukkit`, `Spigot`
 - 💻 **Tools:** `IntelliJ IDEA`, `Git`, `GitHub`
 
 **🤝 Let's build something**
