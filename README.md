@@ -9,7 +9,7 @@
 
 **🗺️ My skills**
 
-- 💬 **Languages:** `Java`, `C#`
+- 💬 **Languages:** `Java`, `Kotlin`, `C#`
 - 🖥️ **Desktop:** `Windows Forms`, `.NET Framework`, `Win32 API`
 - ☕ **Java:** `Loom (virtual threads)`, `Class-File API`
 - 🗄️ **Databases:** `SQLite`, `H2`, `MongoDB`
