@@ -1,35 +1,21 @@
-<h1 align="center">itzkollaks</h1>
+# Hi there, I'm itzkollaks 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&width=440&lines=Добро+пожаловать+на+мой+профиль!" alt="Добро пожаловать на мой профиль!" />
-</p>
+**👨‍💻 About me**
 
-<h3 align="center">☕ Пишу на Java и C#</h3>
+- ☕ I write code in **Java** and **C#**.
+- ⛏️ I like working on Minecraft servers and building plugins with Spigot.
+- 🖥️ I build small Windows utilities, from hardware info tools to apps that live in the system tray.
+- 🎮 I once wondered how long I'd been gaming and ended up writing a timer.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/Spigot-ED8106?style=for-the-badge&logo=spigotmc&logoColor=white" alt="Spigot" />
-</p>
+**🗺️ My skills**
 
----
+- 💬 **Languages:** `Java`, `C#`
+- 🖥️ **Desktop:** `Windows Forms`, `.NET Framework`, `Win32 API`
+- ⛏️ **Minecraft:** `Spigot API`
+- 🛠️ **Tools:** `IntelliJ IDEA`, `Git`, `GitHub`
 
-<h2 align="center">🎮 HowHourInGames</h2>
+**🤝 Let's build something**
 
-<p align="center">
-  Сколько времени ушло на игру, если она не в Steam?<br/>
-  Я сделал счётчик для Windows. Добавляешь EXE и видишь в трее<br/>
-  время текущего сеанса, за сегодня и за всё время.
-</p>
-
-<p align="center">
-  <a href="https://github.com/itzkollaks/HowHourInGames"><img src="https://img.shields.io/badge/Исходный_код-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Исходный код" /></a>
-  <a href="https://github.com/itzkollaks/HowHourInGames/releases/latest/download/HowHourInGames.exe"><img src="https://img.shields.io/badge/Скачать_EXE-238636?style=for-the-badge" alt="Скачать EXE" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=itzkollaks&color=blueviolet&style=flat-square" alt="Просмотры профиля" />
-</p>
+- 🧩 Minecraft plugins that make running a server easier
+- 🪟 Windows utilities that stay out of the way until you need them
+- ⚙️ Tools that turn a repetitive task into a single click
